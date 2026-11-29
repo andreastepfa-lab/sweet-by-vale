@@ -59,7 +59,7 @@ const T = {
   es: {
     skip: "Saltar al contenido", navMenu: "Menú", navHow: "Cómo pedir", navStory: "Valeria", myOrder: "Mi pedido",
     heroKicker: "Por encargo en Wayne, New Jersey",
-    heroTitle: "Postres en vaso <em>hechos a mano</em> por Valeria.",
+    heroTitle: "Postres <em>hechos a mano</em> por Valeria.",
     galleryTitle: "Así llegan <em>a tu mesa</em>", galleryIntro: "Fotos reales de pedidos preparados por Valeria.", from: "desde",
     heroLede: "Elige tus favoritos, dinos la fecha y recíbelos en Wayne, New Jersey. Cada pedido ayuda a Valeria a crecer como joven emprendedora.",
     heroCta: "Elegir mis postres", heroSecondary: "Conoce a Valeria",
@@ -110,7 +110,7 @@ const T = {
   en: {
     skip: "Skip to content", navMenu: "Menu", navHow: "How to order", navStory: "Valeria", myOrder: "My order",
     heroKicker: "Made to order in Wayne, New Jersey",
-    heroTitle: "Dessert cups <em>handmade</em> by Valeria.",
+    heroTitle: "Desserts <em>handmade</em> by Valeria.",
     galleryTitle: "How they reach <em>your table</em>", galleryIntro: "Real photos of orders prepared by Valeria.", from: "from",
     heroLede: "Pick your favorites, tell us the date and get them in Wayne, New Jersey. Every order helps Valeria grow as a young entrepreneur.",
     heroCta: "Choose my desserts", heroSecondary: "Meet Valeria",
