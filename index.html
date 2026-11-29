@@ -3,17 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#765079" />
+    <meta name="theme-color" content="#45224c" />
     <meta
       name="description"
-      content="Sweet by Vale: postres hechos con cariño en Wayne, New Jersey. Explora nuestro menú y envía tu pedido por WhatsApp."
+      content="Sweet by Vale: postres en vaso hechos por encargo en Wayne, New Jersey. Elige tus favoritos y envía tu pedido por WhatsApp."
     />
-    <title>Sweet by Vale | Creaciones dulces en Wayne, NJ</title>
+    <title>Sweet by Vale</title>
     <link rel="canonical" href="https://andreastepfa-lab.github.io/sweet-by-vale/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sweet by Vale" />
     <meta property="og:title" content="Sweet by Vale | Postres por encargo en Wayne, NJ" />
-    <meta property="og:description" content="Postres hechos con cariño. Mira el menú y envía tu pedido por WhatsApp." />
+    <meta property="og:description" content="Postres en vaso hechos a mano por Valeria. Elige tus favoritos y pide por WhatsApp." />
     <meta property="og:url" content="https://andreastepfa-lab.github.io/sweet-by-vale/" />
     <meta property="og:image" content="https://andreastepfa-lab.github.io/sweet-by-vale/assets/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -25,302 +25,260 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261113-5" />
-    <script src="script.js?v=20261113-5" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261125-2" />
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="script.js?v=20261125-2" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+    <a class="skip-link" href="#main" data-t="skip">Saltar al contenido</a>
 
     <header class="site-header" id="top">
-      <div class="header-inner shell">
-        <a class="brand" href="#top" aria-label="Sweet by Vale, inicio">
-          <img src="assets/logo-round.png" alt="Logo de Sweet by Vale" width="320" height="320" />
-          <span>
-            <strong>Sweet by Vale</strong>
-            <small data-i18n="brandTagline">Creaciones dulces</small>
-          </span>
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Sweet by Vale">
+          <img src="assets/logo-round.png" alt="" width="320" height="320" />
+          <span class="brand-name">Sweet by Vale</span>
         </a>
-
-        <nav class="desktop-nav" aria-label="Navegación principal">
-          <a href="#menu" data-i18n="navMenu">Menú</a>
-          <a href="#story" data-i18n="navStory">Nuestra historia</a>
-          <a href="#order" data-i18n="navOrder">Pedir</a>
+        <nav class="main-nav" aria-label="Principal">
+          <a href="#menu" data-t="navMenu">Menú</a>
+          <a href="#como" data-t="navHow">Cómo pedir</a>
+          <a href="#historia" data-t="navStory">Valeria</a>
         </nav>
-
         <div class="header-actions">
-          <button class="language-toggle" id="languageToggle" type="button" aria-label="Cambiar idioma">
-            EN
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Change language to English">EN</button>
+          <button class="btn btn-plum btn-compact" type="button" data-open-order>
+            <span data-t="myOrder">Mi pedido</span>
+            <span class="count" id="headerCount">0</span>
           </button>
-          <a class="button button-small" href="#order">
-            <span data-i18n="orderNow">Haz tu pedido</span>
-            <span class="cart-count" id="headerCartCount" aria-label="Productos en el pedido">0</span>
-          </a>
         </div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero shell" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow" data-i18n="heroEyebrow">La historia de Sweet by Vale</p>
-          <h1 id="hero-title" data-i18n="heroTitle">El dulce sueño de Valeria, hecho con cariño.</h1>
-          <p class="hero-description" data-i18n="heroDescription">
-            Sweet by Vale nació de la ilusión de Valeria por crear postres bonitos y deliciosos. Con el apoyo de su familia, cada pedido le permite aprender, crecer y compartir un poquito de alegría.
-          </p>
-          <div class="hero-actions">
-            <a class="button" href="#menu" data-i18n="seeMenu">Ver todos los postres</a>
-            <a class="text-link" href="#order" data-i18n="startOrder">Comenzar pedido</a>
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="sparkles" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker"><span class="dot"></span><span data-t="heroKicker">Por encargo en Wayne, New Jersey</span></p>
+            <h1 id="heroTitle">Postres en vaso <em>hechos a mano</em> por Valeria.</h1>
+            <p class="lede" data-t="heroLede">
+              Elige tus favoritos, dinos la fecha y recíbelos en Wayne, New Jersey. Cada pedido ayuda a Valeria a crecer como joven emprendedora.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-gold btn-large btn-shine" href="#menu" data-t="heroCta">Elegir mis postres</a>
+              <a class="btn btn-light btn-large" href="#historia" data-t="heroSecondary">Conoce a Valeria</a>
+            </div>
+            <dl class="hero-facts">
+              <div>
+                <dt data-t="factPriceLabel">Dos tamaños</dt>
+                <dd data-t="factPrice">5 oz $4 y 9 oz $6</dd>
+              </div>
+              <div>
+                <dt data-t="factLeadLabel">Por encargo</dt>
+                <dd data-t="factLead">Pide con 2 días de anticipación</dd>
+              </div>
+              <div>
+                <dt data-t="factPayLabel">Pago</dt>
+                <dd data-t="factPay">Zelle o efectivo</dd>
+              </div>
+            </dl>
           </div>
-          <div class="hero-points" aria-label="Información de servicio">
-            <span data-i18n="freshPoint">Preparados por encargo</span>
-            <span data-i18n="waynePoint">Entrega a domicilio disponible</span>
-            <span data-i18n="confirmPoint">Disponibilidad confirmada por WhatsApp</span>
+          <div class="hero-stage" id="heroStage" aria-hidden="true">
+            <div class="halo"></div>
+            <div class="shape shape-right" style="--d: 30"><div class="shape-in" data-slot="2"></div></div>
+            <div class="shape shape-main" style="--d: 16">
+              <div class="shape-in" data-slot="0"></div>
+            </div>
+            <div class="shape shape-left" style="--d: 38"><div class="shape-in" data-slot="1"></div></div>
+            <div class="hero-tag" id="heroTag"><span id="heroTagName"></span><b id="heroTagPrice"></b></div>
+            <div class="hero-dots" id="heroDots"></div>
+            <div class="seal">
+              <svg viewBox="0 0 200 200">
+                <defs><path id="sealPath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+                <text><textPath href="#sealPath" startOffset="0" textLength="482" lengthAdjust="spacing">SWEET BY VALE ✦ CREACIONES DULCES ✦</textPath></text>
+              </svg>
+              <img src="assets/logo-round.png" alt="" />
+            </div>
           </div>
-        </div>
-
-        <div class="hero-story-card" aria-label="Historia de Valeria">
-          <span class="gold-heart heart-one" aria-hidden="true">♡</span>
-          <span class="gold-heart heart-two" aria-hidden="true">♡</span>
-          <div class="hero-logo-wrap">
-            <img src="assets/logo-round.png" alt="Logo de Sweet by Vale" width="320" height="320" fetchpriority="high" />
-          </div>
-          <p class="story-kicker" data-i18n="heroStoryKicker">Aprender haciendo</p>
-          <h2 data-i18n="heroStoryTitle">Un pequeño emprendimiento con un gran propósito</h2>
-          <p data-i18n="heroStoryText">
-            Cada creación ayuda a Valeria a desarrollar su creatividad, asumir responsabilidades y dar nuevos pasos como joven emprendedora.
-          </p>
-          <div class="dream-ribbon" data-i18n="dreamRibbon">Hecho por encargo en Wayne, NJ</div>
         </div>
       </section>
 
-      <section class="intro-strip" aria-label="Presentación">
-        <div class="shell intro-strip-inner">
-          <p data-i18n="introStrip">
-            Un antojo especial para compartir, celebrar o simplemente hacer más dulce tu día.
-          </p>
-          <div class="intro-links">
-            <span data-i18n="paymentShort">Zelle o efectivo</span>
-            <a href="https://wa.me/18623798696" target="_blank" rel="noreferrer" data-i18n="whatsappContact">Escríbenos por WhatsApp</a>
-          </div>
+      <div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
+
+      <section class="menu shell" id="menu" aria-labelledby="menuTitle">
+        <div class="section-head rv">
+          <h2 id="menuTitle" data-th="menuTitle">Arma tu pedido</h2>
+          <p data-t="menuIntro">Elige el tamaño de cada postre y agrégalo. Puedes cambiar cantidades antes de enviar.</p>
         </div>
-      </section>
-
-      <section class="menu-section shell" id="menu" aria-labelledby="menu-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="menuEyebrow">Nuestro portafolio</p>
-            <h2 id="menu-title" data-i18n="menuTitle">Elige tu postre favorito</h2>
-          </div>
-          <p data-i18n="menuDescription">
-            Elige entre 5 oz y 9 oz, selecciona la fecha y prepara tu pedido.
-          </p>
-        </div>
-
-        <div class="product-grid">
-          <article class="product-card">
-            <div class="product-image">
-              <img src="assets/parfait-mora-studio.jpg" alt="Parfait de mora en vaso" loading="lazy" />
-            </div>
-            <div class="product-body">
-              <h3 data-i18n="parfaitName">Parfait de mora</h3>
-              <p data-i18n="parfaitDescription">Fruta, granola y arequipe, con la base que prefieras.</p>
-              <fieldset class="product-options">
-                <legend data-i18n="chooseBase">Elige la base</legend>
-                <label><input type="radio" name="parfait-base" value="Cottage cheese" data-option-es="Cottage cheese" data-option-en="Cottage cheese" checked /> <span>Cottage cheese</span></label>
-                <label><input type="radio" name="parfait-base" value="Yogur griego" data-option-es="Yogur griego" data-option-en="Greek yogurt" /> <span data-i18n="greekYogurt">Yogur griego</span></label>
-              </fieldset>
-              <div class="variant-buttons">
-                <button class="add-button" type="button" data-product="parfait5" data-i18n="sizeFiveFour">5 oz · $4</button>
-                <button class="add-button" type="button" data-product="parfait9" data-i18n="sizeNineSix">9 oz · $6</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-image">
-              <img src="assets/arroz-con-leche-studio.jpg" alt="Arroz con leche en vaso" loading="lazy" />
-            </div>
-            <div class="product-body">
-              <h3 data-i18n="riceName">Arroz con leche</h3>
-              <p data-i18n="riceDescription">Receta casera que puedes terminar con los toppings que prefieras.</p>
-              <fieldset class="product-options product-options-wrap">
-                <legend data-i18n="chooseToppings">Elige tus toppings</legend>
-                <label><input type="checkbox" data-option-es="Canela espolvoreada" data-option-en="Ground cinnamon" checked /> <span data-i18n="cinnamonTopping">Canela espolvoreada</span></label>
-                <label><input type="checkbox" data-option-es="Leche condensada" data-option-en="Condensed milk" /> <span data-i18n="condensedTopping">Leche condensada</span></label>
-                <label><input type="checkbox" data-option-es="Uvas pasas" data-option-en="Raisins" /> <span data-i18n="raisinsTopping">Uvas pasas</span></label>
-              </fieldset>
-              <div class="variant-buttons">
-                <button class="add-button" type="button" data-product="rice5" data-i18n="sizeFiveFour">5 oz · $4</button>
-                <button class="add-button" type="button" data-product="rice9" data-i18n="sizeNineSix">9 oz · $6</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-image">
-              <img src="assets/gelatina-mosaico-studio.jpg" alt="Gelatina mosaico en vaso" loading="lazy" />
-            </div>
-            <div class="product-body">
-              <h3 data-i18n="gelatinName">Gelatina mosaico</h3>
-              <p data-i18n="gelatinDescription">Cubos de gelatina de distintos sabores en una presentación colorida.</p>
-              <div class="variant-buttons">
-                <button class="add-button" type="button" data-product="gelatin5" data-i18n="sizeFiveFour">5 oz · $4</button>
-                <button class="add-button" type="button" data-product="gelatin9" data-i18n="sizeNineSix">9 oz · $6</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-image">
-              <img src="assets/cheesecake-mango-studio.jpg" alt="Cheesecake de mango en vaso" loading="lazy" />
-            </div>
-            <div class="product-body">
-              <h3 data-i18n="mangoName">Cheesecake de mango</h3>
-              <p data-i18n="mangoDescription">Base de galleta, mezcla cremosa y mango fresco.</p>
-              <div class="variant-buttons">
-                <button class="add-button" type="button" data-product="mango5" data-i18n="sizeFiveFour">5 oz · $4</button>
-                <button class="add-button" type="button" data-product="mango9" data-i18n="sizeNineSix">9 oz · $6</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-image">
-              <img src="assets/carlota-limon-studio.jpg" alt="Carlota de limón en vaso" loading="lazy" />
-            </div>
-            <div class="product-body">
-              <h3 data-i18n="carlotaName">Carlota de limón</h3>
-              <p data-i18n="carlotaDescription">Suave crema de limón con una delicada base de galleta.</p>
-              <div class="variant-buttons">
-                <button class="add-button" type="button" data-product="carlota5" data-i18n="sizeFiveFour">5 oz · $4</button>
-                <button class="add-button" type="button" data-product="carlota9" data-i18n="sizeNineSix">9 oz · $6</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card product-card-featured">
-            <div class="product-image">
-              <img src="assets/mousse-maracuya-studio.jpg" alt="Mousse de maracuyá en vaso" loading="lazy" />
-            </div>
-            <div class="product-body">
-              <h3 data-i18n="passionName">Mousse de maracuyá</h3>
-              <p data-i18n="passionDescription">Base de galleta, mousse sedosa y cobertura de maracuyá.</p>
-              <div class="variant-buttons">
-                <button class="add-button" type="button" data-product="passion5" data-i18n="sizeFiveFour">5 oz · $4</button>
-                <button class="add-button" type="button" data-product="passion9" data-i18n="sizeNineSix">9 oz · $6</button>
-              </div>
-            </div>
-          </article>
-        </div>
-        <p class="allergen-note" data-i18n="allergenNote">
-          Alérgenos: nuestros postres pueden contener lácteos, gluten (galleta y granola), frutos secos y huevo. Si tienes alguna alergia, escríbela en tu pedido y la confirmamos por WhatsApp.
+        <div class="product-grid" id="productGrid"></div>
+        <p class="allergens rv" data-t="allergens">
+          Nuestros postres pueden contener lácteos, gluten, frutos secos y huevo. Si tienes una alergia, escríbela en tu pedido y la confirmamos por WhatsApp.
         </p>
       </section>
 
-      <section class="story-section" id="story" aria-labelledby="story-title">
-        <div class="shell story-grid story-editorial">
-          <div class="story-quote-card" aria-label="El sueño de Valeria">
-            <span class="story-quote-heart" aria-hidden="true">♡</span>
-            <p data-i18n="storyQuote">Cada pedido es un paso más en el sueño de Valeria.</p>
-            <span>Sweet by Vale · Wayne, NJ</span>
+      <section class="gallery" aria-labelledby="galleryTitle">
+        <div class="shell">
+          <div class="section-head rv">
+            <h2 id="galleryTitle" data-th="galleryTitle">Así llegan a tu mesa</h2>
+            <p data-t="galleryIntro">Fotos reales de pedidos preparados por Valeria.</p>
           </div>
-          <div class="story-copy">
-            <p class="eyebrow" data-i18n="storyEyebrow">El impacto de cada pedido</p>
-            <h2 id="story-title" data-i18n="storyTitle">Más que un postre, una oportunidad para crecer</h2>
-            <p data-i18n="storyParagraphOne">Cada compra le permite a Valeria practicar la organización, cuidar la presentación, atender a sus clientes y comprender el valor de trabajar por sus metas.</p>
-            <a class="button" href="#menu" data-i18n="discoverCreations">Descubre sus creaciones</a>
+        </div>
+        <div class="gallery-rail"><div class="gallery-track" id="galleryTrack"></div></div>
+      </section>
+
+      <section class="how" id="como" aria-labelledby="howTitle">
+        <div class="shell">
+          <h2 class="rv" id="howTitle" data-th="howTitle">Pedir toma un minuto</h2>
+          <ol class="steps rv">
+            <li>
+              <span class="step-num">1</span>
+              <h3 data-t="how1Title">Elige tus postres</h3>
+              <p data-t="how1Text">Tamaño, cantidad y toppings. El total se actualiza al instante.</p>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <h3 data-t="how2Title">Dinos cuándo y dónde</h3>
+              <p data-t="how2Text">Recoge en Wayne o pide entrega a domicilio. El cargo de entrega se confirma antes de preparar.</p>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <h3 data-t="how3Title">Envía por WhatsApp</h3>
+              <p data-t="how3Text">Tu pedido llega listo y con número. Valeria confirma disponibilidad y coordina el pago.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="story" id="historia" aria-labelledby="storyTitle">
+        <div class="shell story-grid">
+          <figure class="story-photo rv">
+            <img src="assets/cheesecake-mango.jpg" alt="Cheesecake de mango de Sweet by Vale recién preparado" loading="lazy" />
+          </figure>
+          <div class="story-copy rv" style="--i: 2">
+            <h2 id="storyTitle" data-th="storyTitle">Más que un postre, una oportunidad para crecer</h2>
+            <p data-t="storyP1">
+              Sweet by Vale nació de la ilusión de Valeria por crear postres bonitos y deliciosos. Con el apoyo de su familia, prepara cada pedido a mano en Wayne.
+            </p>
+            <p data-t="storyP2">
+              Cada compra le permite practicar la organización, cuidar la presentación, atender a sus clientes y entender el valor de trabajar por sus metas.
+            </p>
+            <blockquote data-t="storyQuote">Cada pedido es un paso más en el sueño de Valeria.</blockquote>
+            <a class="btn btn-gold" href="#menu" data-t="storyCta">Hacer un pedido</a>
           </div>
         </div>
       </section>
 
-      <section class="order-section shell" id="order" aria-labelledby="order-title">
-        <div class="order-intro">
-          <p class="eyebrow" data-i18n="orderEyebrow">Pedidos por WhatsApp</p>
-          <h2 id="order-title" data-i18n="orderTitle">Arma tu pedido</h2>
-          <p data-i18n="orderDescription">
-            Agrega tus postres y elige el tamaño. El arroz con leche permite seleccionar toppings.
+      <section class="closing shell" aria-labelledby="closingTitle">
+        <div class="closing-panel rv">
+        <div class="glow" aria-hidden="true"></div>
+        <div>
+          <h2 id="closingTitle" data-th="closingTitle">¿Un evento o un pedido grande?</h2>
+          <p data-t="closingText">
+            Para cumpleaños, reuniones y celebraciones preparamos cantidades especiales. Escríbenos y armamos tu pedido juntos.
           </p>
-          <div class="order-contact">
-            <span data-i18n="directContact">Contacto directo</span>
-            <a href="https://wa.me/18623798696" target="_blank" rel="noreferrer" data-i18n="whatsappContact">Escríbenos por WhatsApp</a>
-          </div>
         </div>
-
-        <form class="order-panel" id="orderForm">
-          <div class="order-summary" id="orderSummary" aria-live="polite"></div>
-
-          <div class="form-grid">
-            <label>
-              <span data-i18n="nameLabel">Tu nombre</span>
-              <input id="customerName" name="customerName" autocomplete="name" required />
-            </label>
-            <label>
-              <span data-i18n="dateLabel">Fecha deseada</span>
-              <input id="requestedDate" name="requestedDate" type="date" required aria-describedby="dateHint" />
-              <small class="field-hint" id="dateHint" data-i18n="dateHint">Pedidos con mínimo 2 días de anticipación.</small>
-            </label>
-            <label>
-              <span data-i18n="methodLabel">Método de entrega</span>
-              <select id="fulfillment" name="fulfillment" required>
-                <option value="" data-i18n="selectOption">Selecciona una opción</option>
-                <option value="pickup" data-i18n="pickupOption">Recogida en Wayne</option>
-                <option value="delivery" data-i18n="deliveryOption">Entrega a domicilio</option>
-              </select>
-            </label>
-            <label>
-              <span data-i18n="paymentLabel">Forma de pago</span>
-              <select id="paymentMethod" name="paymentMethod" required>
-                <option value="" data-i18n="selectPayment">Selecciona una opción</option>
-                <option value="zelle">Zelle</option>
-                <option value="cash" data-i18n="cashOption">Efectivo</option>
-              </select>
-            </label>
-            <label class="full-span is-hidden" id="deliveryAddressField">
-              <span data-i18n="addressLabel">Zona o dirección aproximada</span>
-              <input id="deliveryAddress" name="deliveryAddress" autocomplete="street-address" data-i18n-placeholder="addressPlaceholder" placeholder="Ciudad, calle o código postal" />
-            </label>
-            <label>
-              <span data-i18n="notesLabel">Recomendaciones o indicaciones especiales</span>
-              <textarea id="notes" name="notes" rows="3" data-i18n-placeholder="notesPlaceholder" placeholder="Alergias, cambios o cualquier detalle necesario"></textarea>
-            </label>
-          </div>
-
-          <button class="button whatsapp-button" type="submit" data-i18n="sendWhatsApp">Enviar pedido por WhatsApp</button>
-          <p class="form-note" data-i18n="formNote">
-            Puedes pagar por Zelle o en efectivo. El pedido se confirma por WhatsApp.
-          </p>
-        </form>
-      </section>
-
-      <section class="service-note">
-        <div class="shell service-note-inner">
-          <div>
-            <p class="eyebrow" data-i18n="serviceEyebrow">Wayne, New Jersey</p>
-            <h2 data-i18n="serviceTitle">Recogida en Wayne o entrega a domicilio</h2>
-          </div>
-          <p data-i18n="serviceDescription">
-            La entrega a domicilio tiene un cargo adicional calculado según la ubicación y confirmado antes de preparar el pedido.
-          </p>
-          <a class="button button-light" href="https://wa.me/18623798696" target="_blank" rel="noreferrer" data-i18n="askAvailability">Consultar disponibilidad</a>
+        <a class="btn btn-whatsapp btn-large" href="https://wa.me/18623798696" target="_blank" rel="noopener noreferrer" data-t="closingCta">Escribir por WhatsApp</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="shell footer-inner">
-        <div class="footer-brand">
+        <div class="brand">
           <img src="assets/logo-round.png" alt="" width="320" height="320" loading="lazy" />
-          <div>
-            <strong>Sweet by Vale</strong>
-            <span data-i18n="footerTagline">Creaciones dulces hechas con cariño</span>
-          </div>
+          <span class="brand-name">Sweet by Vale</span>
         </div>
-        <p>Wayne, New Jersey · <a href="https://wa.me/18623798696" target="_blank" rel="noreferrer" data-i18n="whatsappShort">WhatsApp</a></p>
-        <a href="#top" class="back-to-top" data-i18n="backTop">Volver arriba</a>
+        <p>Wayne, New Jersey</p>
+        <p><a href="https://wa.me/18623798696" target="_blank" rel="noopener noreferrer">WhatsApp +1 862-379-8696</a></p>
       </div>
     </footer>
+
+    <div class="cart-bar" id="cartBar" hidden>
+      <div class="cart-bar-text">
+        <strong id="barCount">0 postres</strong>
+        <span id="barTotal">$0</span>
+      </div>
+      <button class="btn btn-gold" type="button" data-open-order data-t="barCta">Ver mi pedido</button>
+    </div>
+
+    <dialog class="order-dialog" id="orderDialog" aria-labelledby="dialogTitle">
+      <form class="order-form" id="orderForm" novalidate>
+        <header class="dialog-head">
+          <div>
+            <p class="step-label" id="stepLabel">Paso 1 de 3</p>
+            <h2 id="dialogTitle">Tu pedido</h2>
+          </div>
+          <button class="close-btn" type="button" id="closeDialog" data-t="close">Cerrar</button>
+        </header>
+        <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
+
+        <div class="dialog-body">
+          <section class="pane" data-pane="1">
+            <div id="cartLines"></div>
+          </section>
+
+          <section class="pane" data-pane="2" hidden>
+            <div class="field">
+              <label for="customerName" data-t="nameLabel">Tu nombre</label>
+              <input id="customerName" name="customerName" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="requestedDate" data-t="dateLabel">Fecha de entrega</label>
+              <input id="requestedDate" name="requestedDate" type="date" required />
+              <small data-t="dateHint">Necesitamos mínimo 2 días para preparar tu pedido.</small>
+            </div>
+            <fieldset class="field choice">
+              <legend data-t="methodLabel">¿Cómo lo recibes?</legend>
+              <label><input type="radio" name="fulfillment" id="fulfillPickup" value="pickup" required /><span data-t="pickup">Recojo en Wayne</span></label>
+              <label><input type="radio" name="fulfillment" id="fulfillDelivery" value="delivery" /><span data-t="delivery">Entrega a domicilio</span></label>
+            </fieldset>
+            <div class="field" id="addressField" hidden>
+              <label for="deliveryAddress" data-t="addressLabel">Zona o dirección</label>
+              <input id="deliveryAddress" name="deliveryAddress" autocomplete="street-address" />
+              <small data-t="addressHint">El cargo de entrega depende de la ubicación y se confirma por WhatsApp.</small>
+            </div>
+            <fieldset class="field choice">
+              <legend data-t="payLabel">Forma de pago</legend>
+              <label><input type="radio" name="payment" id="payZelle" value="zelle" required /><span>Zelle</span></label>
+              <label><input type="radio" name="payment" id="payCash" value="cash" /><span data-t="cash">Efectivo</span></label>
+            </fieldset>
+            <div class="field">
+              <label for="notes" data-t="notesLabel">Alergias o indicaciones (opcional)</label>
+              <textarea id="notes" name="notes" rows="3"></textarea>
+            </div>
+          </section>
+
+          <section class="pane" data-pane="3" hidden>
+            <div class="review" id="review"></div>
+          </section>
+
+          <section class="pane pane-done" data-pane="4" hidden>
+            <p class="done-text" data-t="doneText">
+              Envía el mensaje en WhatsApp para que Valeria reciba tu pedido. Esta es tu tarjeta de resumen: guárdala o compártela.
+            </p>
+            <img class="card-preview" id="cardPreview" alt="Tarjeta de resumen del pedido" />
+            <div class="done-actions">
+              <a class="btn btn-outline" id="downloadCard" download data-t="downloadCard">Guardar tarjeta</a>
+              <button class="btn btn-outline" type="button" id="shareCard" hidden data-t="shareCard">Compartir tarjeta</button>
+            </div>
+          </section>
+        </div>
+
+        <footer class="dialog-foot">
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <div class="foot-total" id="footTotal"></div>
+          <div class="foot-actions">
+            <button class="btn btn-ghost" type="button" id="backBtn" data-t="back" hidden>Atrás</button>
+            <button class="btn btn-plum" type="button" id="nextBtn">Continuar</button>
+            <a class="btn btn-whatsapp" id="sendBtn" target="_blank" rel="noopener noreferrer" hidden data-t="send">Enviar pedido por WhatsApp</a>
+            <button class="btn btn-ghost" type="button" id="newOrderBtn" hidden data-t="newOrder">Hacer otro pedido</button>
+          </div>
+        </footer>
+      </form>
+    </dialog>
   </body>
 </html>
